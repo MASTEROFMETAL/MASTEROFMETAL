@@ -21,7 +21,7 @@
 
 
 
-<p align="center"> <a href="https://twofacedleu.straw.page"> <img width="150" height="107" alt="Untitled417_20261201110722" src="https://github.com/user-attachments/assets/7bc16c88-e1b4-409f-966f-2e747f26f466" />
- <a href="https://en.pronouns.page/@LeuLovesDraster"> ࿙<img width="150" height="107" alt="Untitled417_20261201110904" src="https://github.com/user-attachments/assets/4410c350-1637-4aad-881a-ed8733128f08" />
+<p align="center"> <a href="https://twofacedleu.straw.page"><img width="150" height="107" alt="Untitled417_20261201110722" src="https://github.com/user-attachments/assets/7bc16c88-e1b4-409f-966f-2e747f26f466" />
+ <a href="https://en.pronouns.page/@LeuLovesDraster"><img width="150" height="107" alt="Untitled417_20261201110904" src="https://github.com/user-attachments/assets/4410c350-1637-4aad-881a-ed8733128f08" />
   <a href="https://chesterthejester.atabook.org"><img width="150" height="107" alt="Untitled417_20261201110800" src="https://github.com/user-attachments/assets/eff0a0d2-9588-4d07-8bed-8f0423d8f9b2" />
  
