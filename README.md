@@ -46,3 +46,6 @@
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31tolxaquwg3dpjrhhemzmxf2qui&cover_image=true&theme=natemoo-re&show_offline=true&background_color=121212&interchange=true&profanity=false&hide_remaster=true&bar_color_cover=true&bar_color=53b14f">
   </a>
 </p>
+
+me , [bro 1](https://github.com/IT-IS-LARRY) and [bro 2](https://github.com/witherhalo) trust
+<p><img width="498" height="312" alt="IMG_2208" src="https://github.com/user-attachments/assets/fe5bce2a-d0f6-4809-b8eb-2be78687483d" />
