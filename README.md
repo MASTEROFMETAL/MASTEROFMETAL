@@ -30,6 +30,7 @@
   </tr>
 </table>
 
+<img width="30" height="280" alt="Untitled422_20261201184409" src="https://github.com/user-attachments/assets/3a3cdac2-8329-4152-8612-e50ad6e7752c" />
 
 <img width="285.2" align="right" alt="Untitled420_20261201131831" src="https://github.com/user-attachments/assets/6093271a-6d33-44c8-b4f6-bc10745dd0e2" />
 
