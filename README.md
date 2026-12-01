@@ -19,7 +19,7 @@
 <table border="0" align="left" style="margin-bottom: 20; margin-right: 2;">
   <tr align="center">
     <th>
-      <img width="200" height="200" alt="Untitled418_20261201111802" src="https://github.com/user-attachments/assets/5097d1f9-c661-48eb-9bec-f8c237a7f49a" />
+      <img width="100" height="100" alt="Untitled418_20261201111802" src="https://github.com/user-attachments/assets/5097d1f9-c661-48eb-9bec-f8c237a7f49a" />
 <p align="center">
   <a href="https://twofacedleu.straw.page"><img width="140" height="97" alt="Untitled417_20261201110722" src="https://github.com/user-attachments/assets/7bc16c88-e1b4-409f-966f-2e747f26f466" /></a>
   <a href="https://en.pronouns.page/@LeuLovesDraster"><img width="140" height="97" alt="Untitled417_20261201110904" src="https://github.com/user-attachments/assets/12c2a89d-f768-4e51-ab6f-c4155aa184b0" />
