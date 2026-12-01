@@ -14,8 +14,6 @@
 
 <img width="2360" height="350" alt="Untitled414_20261130224032" src="https://github.com/user-attachments/assets/61a30e60-149d-4968-a645-6e7bab4c7e13" />
 
- <details> <summary>thank you. <img width="51" height="39" alt="IMG_1634" src="https://github.com/user-attachments/assets/5db6551d-1491-428c-ad4d-134a7c033c00" /> </summary> <p> <a href="https://github.com/pt-everypony"> 𓊆ྀི❤︎𓊇ྀི࿙PT-EveryPony. </a> </p> <p> <a href="https://github.com/Piddlesjet"> 𓊆ྀི❤︎𓊇ྀི࿙Piddlesjet. </a> </p> </details>
-
 <table border="0" align="left" style="margin-bottom: 20; margin-right: 2;">
   <tr align="center">
     <th>
@@ -34,3 +32,10 @@
 <img width="285.2" align="right" alt="Untitled420_20261201131831" src="https://github.com/user-attachments/assets/6093271a-6d33-44c8-b4f6-bc10745dd0e2" />
 
 <br clear="both" />
+
+
+
+
+
+
+  <details> <summary>thank you. <img width="51" height="39" alt="IMG_1634" src="https://github.com/user-attachments/assets/5db6551d-1491-428c-ad4d-134a7c033c00" /> </summary> <p> <a href="https://github.com/pt-everypony"> 𓊆ྀི❤︎𓊇ྀི࿙PT-EveryPony. </a> </p> <p> <a href="https://github.com/Piddlesjet"> 𓊆ྀི❤︎𓊇ྀི࿙Piddlesjet. </a> </p> </details>
