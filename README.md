@@ -48,9 +48,6 @@
   </a>
 </p>
 
-<p align="center">
   
-me, [bro 1](https://github.com/IT-IS-LARRY) and [bro 2](https://github.com/witherhalo) trust
-
-</p>
-<img width="498" height="312" alt="IMG_2208" src="https://github.com/user-attachments/assets/fe5bce2a-d0f6-4809-b8eb-2be78687483d" />
+⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀me, [bro 1](https://github.com/IT-IS-LARRY) and [bro 2](https://github.com/witherhalo) trust
+</p><img width="498" height="312" alt="IMG_2208" src="https://github.com/user-attachments/assets/fe5bce2a-d0f6-4809-b8eb-2be78687483d" />
