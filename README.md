@@ -37,6 +37,7 @@
 
 
 
+<img width="2360" height="450" alt="Untitled421_20261201183722" src="https://github.com/user-attachments/assets/38035f38-ae74-4c14-afe0-0129a6a2dd7f" />
 
 
 
@@ -47,5 +48,9 @@
   </a>
 </p>
 
-me , [bro 1](https://github.com/IT-IS-LARRY) and [bro 2](https://github.com/witherhalo) trust
-<p><img width="498" height="312" alt="IMG_2208" src="https://github.com/user-attachments/assets/fe5bce2a-d0f6-4809-b8eb-2be78687483d" />
+<p align="center">
+  
+me, [bro 1](https://github.com/IT-IS-LARRY) and [bro 2](https://github.com/witherhalo) trust
+
+</p>
+<img width="498" height="312" alt="IMG_2208" src="https://github.com/user-attachments/assets/fe5bce2a-d0f6-4809-b8eb-2be78687483d" />
