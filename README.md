@@ -17,9 +17,8 @@
  <details> <summary>thank you. <img width="51" height="39" alt="IMG_1634" src="https://github.com/user-attachments/assets/5db6551d-1491-428c-ad4d-134a7c033c00" /> </summary> <p> <a href="https://github.com/pt-everypony"> 𓊆ྀི❤︎𓊇ྀི࿙PT-EveryPony. </a> </p> <p> <a href="https://github.com/Piddlesjet"> 𓊆ྀི❤︎𓊇ྀི࿙Piddlesjet. </a> </p> </details>
 
 
-<table border="0" align="left" style="margin-bottom 20" style="margin-right 2"> <tr align="left"></tr> <th> <img width="150" height="150" alt="Untitled418_20261201111802" src="https://github.com/user-attachments/assets/5097d1f9-c661-48eb-9bec-f8c237a7f49a" />
+<table border="0" align="left" style="margin-bottom 20" style="margin-right 2"> <tr align="left"></tr> <th> <img width="300" height="300" alt="Untitled418_20261201111802" src="https://github.com/user-attachments/assets/5097d1f9-c661-48eb-9bec-f8c237a7f49a" />
 
-<img width="200" height="114" alt="IMG_2190" src="https://github.com/user-attachments/assets/807f6c62-f3f3-4118-9777-54c08aead1ef" />
 
 
 <p align="center"> <a href="https://twofacedleu.straw.page"> <img width="150" height="107" alt="Untitled417_20261201110722" src="https://github.com/user-attachments/assets/7bc16c88-e1b4-409f-966f-2e747f26f466" />
