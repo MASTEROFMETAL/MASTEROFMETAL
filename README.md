@@ -16,12 +16,21 @@
 
  <details> <summary>thank you. <img width="51" height="39" alt="IMG_1634" src="https://github.com/user-attachments/assets/5db6551d-1491-428c-ad4d-134a7c033c00" /> </summary> <p> <a href="https://github.com/pt-everypony"> 𓊆ྀི❤︎𓊇ྀི࿙PT-EveryPony. </a> </p> <p> <a href="https://github.com/Piddlesjet"> 𓊆ྀི❤︎𓊇ྀི࿙Piddlesjet. </a> </p> </details>
 
+<table border="0" align="left" style="margin-bottom: 20; margin-right: 2;">
+  <tr align="center">
+    <th>
+      <img width="200" height="200" alt="Untitled418_20261201111802" src="https://github.com/user-attachments/assets/5097d1f9-c661-48eb-9bec-f8c237a7f49a" />
+<p align="center">
+  <a href="https://twofacedleu.straw.page"><img width="140" height="97" alt="Untitled417_20261201110722" src="https://github.com/user-attachments/assets/7bc16c88-e1b4-409f-966f-2e747f26f466" /></a>
+  <a href="https://en.pronouns.page/@LeuLovesDraster"><img width="140" height="97" alt="Untitled417_20261201110904" src="https://github.com/user-attachments/assets/12c2a89d-f768-4e51-ab6f-c4155aa184b0" />
+</a>
+  <a href="https://chesterthejester.atabook.org"><img width="140" height="97" alt="Untitled417_20261201110800" src="https://github.com/user-attachments/assets/eff0a0d2-9588-4d07-8bed-8f0423d8f9b2" /></a>
+</p>
+</td>
+  </tr>
+</table>
 
-<table border="0" align="left" style="margin-bottom 20" style="margin-right 2"> <tr align="left"></tr> <th> <img width="300" height="300" alt="Untitled418_20261201111802" src="https://github.com/user-attachments/assets/5097d1f9-c661-48eb-9bec-f8c237a7f49a" />
 
+<img width="285.2" align="right" alt="Untitled420_20261201131831" src="https://github.com/user-attachments/assets/6093271a-6d33-44c8-b4f6-bc10745dd0e2" />
 
-
-<p align="center"> <a href="https://twofacedleu.straw.page"><img width="150" height="107" alt="Untitled417_20261201110722" src="https://github.com/user-attachments/assets/7bc16c88-e1b4-409f-966f-2e747f26f466" />
- <a href="https://en.pronouns.page/@LeuLovesDraster"><img width="150" height="107" alt="Untitled417_20261201110904" src="https://github.com/user-attachments/assets/4410c350-1637-4aad-881a-ed8733128f08" />
-  <a href="https://chesterthejester.atabook.org"><img width="150" height="107" alt="Untitled417_20261201110800" src="https://github.com/user-attachments/assets/eff0a0d2-9588-4d07-8bed-8f0423d8f9b2" />
- 
+<br clear="both" />
