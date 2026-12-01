@@ -4,7 +4,8 @@
 <img width="2360" height="1640" alt="Untitled410_20261130222344" src="https://github.com/user-attachments/assets/fde65e68-124c-4a85-8e5d-c109e7954cf7" />
 
 <p align="center">
-<img width="99" height="56" alt="Untitled412_20261130223709" src="https://github.com/user-attachments/assets/044af92d-1122-4036-84d0-4dca42903aaf" />
+<img width="99" height="56" alt="Untitled411_20261201103129" src="https://github.com/user-attachments/assets/6cd2fc03-8764-4fcd-97c8-2e5a3569f11c" />
+
 <img width="99" height="56" alt="Untitled413_20261130223723" src="https://github.com/user-attachments/assets/1500782a-2df6-46cc-9387-83b8ad24053e" />
 <img width="99" height="56" alt="Untitled411_20261130223614" src="https://github.com/user-attachments/assets/60a9cebe-51f6-4dc2-ba09-e8afabcb8ec9" />
 
