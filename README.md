@@ -23,7 +23,8 @@
 <p align="center">
 
   <a href="https://en.pronouns.page/@LeuLovesDraster"><img width="130" height="87" alt="Untitled417_20261201110904" src="https://github.com/user-attachments/assets/12c2a89d-f768-4e51-ab6f-c4155aa184b0" />
-</a>
+<a href="https://twofacedleu.straw.page"><img width="130" height="87" alt="Untitled417_20261201110722" src="https://github.com/user-attachments/assets/877e50dc-267b-473f-8b20-ac8bd15eca76" />
+
   <a href="https://chesterthejester.atabook.org"><img width="130" height="87" alt="Untitled417_20261201110800" src="https://github.com/user-attachments/assets/eff0a0d2-9588-4d07-8bed-8f0423d8f9b2" /></a>
 </p>
 </td>
@@ -31,6 +32,7 @@
 </table>
 
 <img width="24" height="280" alt="Untitled422_20261201184409" src="https://github.com/user-attachments/assets/3a3cdac2-8329-4152-8612-e50ad6e7752c" />
+<img width="280" align=“right” alt="Untitled420_20261201131831" src="https://github.com/user-attachments/assets/bdca73d3-d2c0-47b5-8d94-fd52b81f042b" />
 
 
 <br clear="both" />
