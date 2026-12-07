@@ -22,7 +22,7 @@
       <img width="150" height="150" alt="Untitled418_20261201111802" src="https://github.com/user-attachments/assets/5097d1f9-c661-48eb-9bec-f8c237a7f49a" />
 <p align="center">
   <a href="https://en.pronouns.page/@LeuLovesDraster"><img width="130" height="87" alt="Untitled417_20261201110904" src="https://github.com/user-attachments/assets/12c2a89d-f768-4e51-ab6f-c4155aa184b0" />
-<a href="https://twofacedleu.straw.page"><img width="130" height="87" alt="Untitled417_20261201110722" src="https://github.com/user-attachments/assets/877e50dc-267b-473f-8b20-ac8bd15eca76" />
+<a href="https://jesterheart.straw.page"><img width="130" height="87" alt="Untitled417_20261201110722" src="https://github.com/user-attachments/assets/877e50dc-267b-473f-8b20-ac8bd15eca76" />
   <a href="https://chesterthejester.atabook.org"><img width="130" height="87" alt="Untitled417_20261201110800" src="https://github.com/user-attachments/assets/eff0a0d2-9588-4d07-8bed-8f0423d8f9b2" /></a>
 </p>
 </td>
@@ -48,6 +48,5 @@
   </a>
 </p>
 
+
   
-⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀me, [bro 1](https://github.com/IT-IS-LARRY) and [bro 2](https://github.com/witherhalo) trust
-</p><img width="498" height="312" alt="IMG_2208" src="https://github.com/user-attachments/assets/fe5bce2a-d0f6-4809-b8eb-2be78687483d" />
