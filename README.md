@@ -49,4 +49,15 @@
 </p>
 
 
+
+
+
+<details>
+ <summary>Friend Group and fruends </summary>
+ <p><a href="https://github.com/witherhalo">wither</p>
+   <p><a href="https://github.com/IT-IS-LARRY">suma</p>
+        <p><a href="https://github.com/soli-banana">soli</p>
+             <p><a href="https://github.com/ciaw100">ciaw</p>
+                  <p><a href="https://github.com/FEMTANYLX">nami</p>
+                    </details>
   
