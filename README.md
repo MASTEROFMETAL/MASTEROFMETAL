@@ -61,5 +61,8 @@
         <p><a href="https://github.com/soli-banana">soli</p>
              <p><a href="https://github.com/ciaw100">ciaw</p>
                   <p><a href="https://github.com/FEMTANYLX">nami</p>
+                    <p><a href=""><img width="536" height="352" alt="Untitled442_20261207173739" src="https://github.com/user-attachments/assets/b225c340-91f3-49b6-abe1-ee9176b407ac" />
+</p>
                     </details>
+                    
   
